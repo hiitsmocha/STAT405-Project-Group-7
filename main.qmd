@@ -1,0 +1,16 @@
+---
+
+title: "NFL Data Analytics"
+
+author: "Nam Nguyen, Jonathan de Leef, Mykhaylo Negrych, Aliq Jivani"
+
+format:
+
+ pdf: default
+
+fontsize: 10pt
+
+geometry: margin=1in
+
+---
+
